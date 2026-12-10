@@ -1,77 +1,45 @@
-# 🚀 Marcelo Ezequiel Romero
+# Marcelo Ezequiel Romero
 
-![GitHub Banner](https://github.com/mar-romero/banner.png)
+**Full Stack Developer & AI Engineer**  
+TypeScript, Node.js y Next.js para fintech · Python y RAG en AWS  
+Buenos Aires, Argentina
 
-## 💻 Sobre Mí
+[LinkedIn](https://www.linkedin.com/in/mar-romero-/) · [Portafolio](https://mar-romero.vercel.app/) · [Contacto](mailto:romero.marcelo.ar@gmail.com)
 
-Soy un **Desarrollador Backend** con experiencia en **Node.js, TypeScript y Python**. Me especializo en **arquitecturas escalables, microservicios y soluciones serverless en AWS**. Apasionado por la **automatización, optimización de procesos y el desarrollo de software eficiente**, me enfoco en construir sistemas robustos y bien estructurados aplicando principios SOLID y Arquitectura Hexagonal.
+## Experiencia
 
-📍 **Ubicación:** Buenos Aires, Argentina\
-📧 **Contacto:** [romero.marcelo.ar@gmail.com](mailto:romero.marcelo.ar@gmail.com)\
-🔗 **Conéctate conmigo:** [LinkedIn](https://www.linkedin.com/in/mar-romero-/) | [Portafolio](https://mar-romero.vercel.app/) | [GitHub](https://github.com/mar-romero)
+### SUGA · Desarrollador Full Stack (Pagos)
+*Abr. 2025 – nov. 2026 · Argentina, remoto*
 
----
+- Diseñé y desarrollé un módulo de conciliación que automatizó el cotejo manual de pagos y reembolsos. El flujo buscaba cada hora los reportes de adquirentes por SFTP, normalizaba archivos PDF y CSV a JSON y los comparaba con transacciones internas. Registraba coincidencias, discrepancias y operaciones sin contraparte, y conservaba los cupones discrepantes para cotejarlos en días posteriores.
+- Implementé servicios con **TypeScript, Node.js y Go** e interfaces en **Next.js** para revisar transacciones, comisiones y diferencias. Propuse la arquitectura, las integraciones y los esquemas de datos del módulo.
+- Usé **NATS** para comunicar módulos de pagos, conciliación y tarjetas prepagas. Integré servicios de **Mastercard** para emitir tarjetas y usé **Jenkins**, Docker y Kubernetes para despliegues en desarrollo.
 
-## 🛠️ Tecnologías y Herramientas
+### IVCISA · Full Stack Developer & AI Engineer
+*Ago. 2024 – abr. 2025 · Panamá, remoto*
 
-- **Lenguajes:** Node.js, TypeScript, Python, JavaScript
-- **Frameworks y Librerías:** Next.js, Express, TypeORM, Sequelize, Serverless Framework
-- **Cloud Computing (AWS):** Lambda, API Gateway, DynamoDB, RDS, SQS, SNS, Bedrock
-- **Arquitectura de Software:** Microservicios, Arquitectura Hexagonal, Serverless, Patrones de Diseño
-- **DevOps & CI/CD:** Terraform, GitLab CI/CD, Docker
-- **Bases de Datos:** PostgreSQL, DynamoDB, MySQL
+- Desarrollé y desplegué tres asistentes documentales con **Python, Next.js y RAG en AWS**. Trabajé con Amazon Bedrock, LangChain, embeddings y búsqueda híbrida en MongoDB Atlas.
+- Evalué por separado la recuperación de fragmentos y la fidelidad de respuestas y citas, con preguntas y respuestas esperadas acordadas con el cliente. En una evaluación de 40 preguntas sobre contratos y adendas, las respuestas correctas con cita válida pasaron de **26 a 36** tras vincular los documentos y considerar la vigencia de las modificaciones.
+- Implementé **Kafka** para comunicar dos servidores bancarios mediante notificaciones.
 
----
+### DaCodes · Desarrollador Backend (proyecto DD360)
+*Ago. 2022 – ago. 2024 · México, remoto*
 
-## 📌 Experiencia Profesional
+- Desarrollé con **TypeScript y Node.js** una calculadora de créditos que reemplazó la simulación manual en Excel. Integré **Buró de Crédito de México** en el flujo de análisis y preinscripción.
+- Participé en la migración del análisis crediticio de PHP a TypeScript y en un flujo interno de comités con generación de PDF y firma mediante DocuSign.
 
-### **Backend Developer | IVCISA | Panamá** (Ago 2024 - Ene 2025)
-- Desarrollo de **soluciones serverless en AWS** con Lambda y API Gateway.
-- Implementación de **chatbots con IA en AWS Bedrock**.
-- Diseño de **arquitecturas escalables basadas en eventos**.
+### Experiencia anterior
 
-### **Backend Developer | DaCodes - DD360 | México** (Ago 2022 - Ago 2024)
-- Migración de **sistemas financieros de PHP a Node.js/TypeScript con AWS**.
-- Creación de un **motor de cálculo financiero** reduciendo tiempos de procesamiento de 15 min a 30 seg.
-- Integración de APIs como **Buró de Crédito, DocuSign y Conekta**.
-- Optimización de **infraestructura AWS con Terraform y CI/CD**.
+- **Desarrollo independiente** · Sept. 2021 – ago. 2022. Aplicaciones de inventario y ventas, calculadora de mudanzas y APIs para clientes.
+- **OCASA** · May. 2020 – sept. 2021 · Híbrido. Automatización de operaciones logísticas con Python, pandas y MySQL.
 
-### **Backend Developer Freelance | Autónomo** (Sep 2021 - Ago 2022)
-- Creación de **sistemas de automatización con Python y Selenium**.
-- Desarrollo de **sistemas de gestión de inventarios** con Node.js y PostgreSQL.
-- Optimización de procesos empresariales con arquitecturas **serverless** y automatización.
+## Proyectos
 
----
+- [Poker Analysis Core](https://github.com/mar-romero/poker) · Biblioteca en Python para evaluar manos de póker y calcular equidad exacta en el river.
 
-## 🏆 Logros Destacados
-✅ Reducción del **70% en tiempos de procesamiento** en sistemas financieros.\
-✅ Automatización del **85% de procesos manuales** para clientes empresariales.\
-✅ Implementación de **chatbots con IA en AWS**, con un 95% de precisión en respuestas.\
-✅ Optimización de **infraestructura AWS**, reduciendo costos en un **40%**.\
-✅ Aplicación de **principios SOLID y Arquitectura Hexagonal** para escalabilidad.
+## Formación e idiomas
 
----
-
-## 📚 Educación y Certificaciones
-
-- **AWS Solution Architect Associate** - En progreso (2024)
-- **Desarrollador Backend Node.js** - Alkemy (2022)
-- **Desarrollador Python** - UTN FRBA (2021)
-
----
-
-## 📊 Estadísticas de GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mar-romero&show_icons=true&theme=dark)\
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mar-romero&layout=compact&theme=dark)
-
----
-
-## 📫 Conéctate Conmigo
-
-Si estás interesado en colaborar en proyectos innovadores, discutir sobre **backend, AWS o automatización**, ¡contáctame! 🚀
-
-🔗 [LinkedIn](https://www.linkedin.com/in/mar-romero-/) | 🌎 [Portafolio](https://mar-romero.vercel.app/) | 🖥️ [GitHub](https://github.com/mar-romero) | 📧 [romero-ar@hotmail.com](mailto:romero-ar@hotmail.com)
-
-
-
+- **Alkemy** · Desarrollo backend con Node.js, ago. 2021.
+- **UTN FRBA** · Desarrollo con Python, 2021.
+- **Instituto Luis A. Huergo** · Técnico electrónico, 2010.
+- **Inglés B2** · Lectura, escucha y comunicación escrita.
