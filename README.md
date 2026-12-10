@@ -1,7 +1,7 @@
 # Marcelo Ezequiel Romero
 
-**Full Stack Developer & AI Engineer**  
-TypeScript, Node.js y Next.js para fintech · Python y RAG en AWS  
+**Desarrollador Full Stack | TypeScript, Node.js y Next.js**  
+Diseñé y construí un módulo que automatizó la conciliación de pagos y reembolsos en SUGA. También desarrollé backends en Python para asistentes documentales con RAG en AWS.  
 Buenos Aires, Argentina
 
 [LinkedIn](https://www.linkedin.com/in/mar-romero-/) · [Portafolio](https://mar-romero.vercel.app/) · [Contacto](mailto:romero.marcelo.ar@gmail.com)
@@ -18,7 +18,7 @@ Buenos Aires, Argentina
 ### IVCISA · Full Stack Developer & AI Engineer
 *Ago. 2024 – abr. 2025 · Panamá, remoto*
 
-- Desarrollé y desplegué tres asistentes documentales con **Python, Next.js y RAG en AWS**. Trabajé con Amazon Bedrock, LangChain, embeddings y búsqueda híbrida en MongoDB Atlas.
+- Desarrollé el **backend en Python** y la interfaz en **Next.js** de tres asistentes documentales con **RAG** que desplegué en AWS. Trabajé con Amazon Bedrock, LangChain, embeddings y búsqueda híbrida en MongoDB Atlas.
 - Evalué por separado la recuperación de fragmentos y la fidelidad de respuestas y citas, con preguntas y respuestas esperadas acordadas con el cliente. En una evaluación de 40 preguntas sobre contratos y adendas, las respuestas correctas con cita válida pasaron de **26 a 36** tras vincular los documentos y considerar la vigencia de las modificaciones.
 - Implementé **Kafka** para comunicar dos servidores bancarios mediante notificaciones.
 
