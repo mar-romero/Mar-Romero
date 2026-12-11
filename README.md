@@ -1,46 +1,60 @@
 # Marcelo Ezequiel Romero
 
-**Full Stack Developer | TypeScript, Node.js y React/Next.js**  
-Desarrollo aplicaciones web e integraciones para equipos de pagos y crédito. En SUGA construí un módulo de conciliación de punta a punta, desde la importación de informes de adquirentes hasta la consulta web. También desarrollé una calculadora de créditos y asistentes documentales con Python y AWS.  
+**Full Stack Developer | TypeScript, Node.js, Python, React & Next.js**  
 Buenos Aires, Argentina
 
-[LinkedIn](https://www.linkedin.com/in/mar-romero-/) · [Portafolio](https://mar-romero.vercel.app/) · [Contacto](mailto:romero.marcelo.ar@gmail.com)
+I build web applications, integrations, and document assistants. I like taking part from architecture and technology selection through implementation and deployment. My work includes payment reconciliation, credit simulation, and retrieval-augmented generation (RAG) on AWS.
 
-## Experiencia
+[LinkedIn](https://www.linkedin.com/in/mar-romero-/) · [Portfolio](https://mar-romero.vercel.app/) · [Email](mailto:romero.marcelo.ar@gmail.com)
 
-### SUGA · Desarrollador Full Stack (Pagos)
-*Abr. 2025 – nov. 2026 · Argentina, remoto*
+## Experience
 
-- Construí desde cero el módulo de conciliación de pagos y reembolsos con TypeScript y Node.js en el backend y Next.js en el frontend. El equipo pasó de revisar operaciones manualmente a consultar coincidencias, diferencias y faltantes en la web.
-- Automaticé la descarga horaria de informes de Payway, Fiserv, American Express y Naranja vía SFTP. Convertí PDF y CSV a JSON, cotejé los datos con las operaciones internas y conservé los cupones pendientes de conciliación.
-- Propuse la arquitectura, las integraciones y los esquemas de datos del módulo. También trabajé en servicios escritos en **Go**.
-- Usé **NATS** para comunicar módulos de pagos, conciliación y tarjetas prepagas. Integré servicios de **Mastercard** para emitir tarjetas y usé **Jenkins**, Docker y Kubernetes para despliegues en desarrollo.
+### SUGA | Full Stack Developer
+*Apr 2025 – Nov 2026 · Remote, Argentina*
 
-### IVCISA · Full Stack Developer & AI Engineer
-*Ago. 2024 – abr. 2025 · Panamá, remoto*
+- Built a payment and refund reconciliation module from scratch with **TypeScript and Node.js** on the backend and **Next.js** on the frontend. Implemented the interface from the UI/UX designer's designs. The team used it to review reconciliation results every day, investigate discrepancies, and make corrections when needed.
+- Automated hourly SFTP downloads from Payway, Fiserv, American Express, and Naranja. Converted PDF and CSV reports to JSON and matched them against internal records stored in **MongoDB**.
+- Stored unmatched internal transaction records for later reconciliation when an acquirer report arrived incomplete. Added a manual rerun option for cases where a report was unavailable.
+- Worked with **Go** and **NATS** and deployed to development environments with Jenkins, Docker, and Kubernetes. Used Lens to work with the cluster. Contributed to prepaid card onboarding, approvals, limits, and transaction workflows, and used Mastercard services for card issuance.
 
-- Desarrollé el **backend en Python** y la interfaz en **Next.js** de tres asistentes documentales con **RAG** que desplegué en AWS. Trabajé con Amazon Bedrock, LangChain, embeddings y búsqueda híbrida en MongoDB Atlas.
-- Los clientes aportaban preguntas para calificar las respuestas. Evalué por separado la recuperación de fragmentos y la fidelidad de las respuestas y sus citas. En una evaluación de **40 preguntas** sobre contratos y adendas, las respuestas correctas con cita válida pasaron de **26 a 36 (del 65 % al 90 %)** tras vincular los documentos y considerar la vigencia de las modificaciones.
-- Implementé **Kafka** para comunicar dos servidores bancarios mediante notificaciones.
+### IVCISA | Full Stack Developer & AI Engineer
+*Aug 2024 – Apr 2025 · Remote, Panama*
 
-### DaCodes · Desarrollador Backend (proyecto DD360)
-*Ago. 2022 – ago. 2024 · México, remoto*
+- Built and deployed **three document assistants** on AWS, using Python on the backend and Next.js on the frontend. Combined text and vector search in MongoDB Atlas and generated answers with source citations through LangChain and Amazon Bedrock.
+- Used **the same 40 questions** about contracts and amendments before and after linking those documents. Correct answers with valid citations increased from **26 to 36 out of 40 (65% to 90%)**. Clients supplied and approved the evaluation questions.
+- Implemented Kafka producers and consumers to exchange events between banking servers. Contributed to a call-handling and routing solution with Amazon Connect and Amazon Lex and deployed it on AWS.
 
-- Desarrollé con **TypeScript y Node.js** una calculadora de créditos que reemplazó la simulación manual en Excel. Integré **Buró de Crédito de México** en el flujo de análisis y preinscripción.
-- Participé en la migración del análisis crediticio de PHP a TypeScript y en un flujo interno de comités con generación de PDF y firma mediante DocuSign.
+### DaCodes | Backend Developer, DD360 Project
+*Aug 2022 – Aug 2024 · Remote, Mexico*
 
-### Experiencia anterior
+- Moved loan simulations from Excel into the application by building a calculator with **TypeScript, Node.js, and PostgreSQL**. Worked with the DD360 team to manually compare results against Excel for amortization, fixed and mixed rates, VAT, and fees.
+- Integrated Mexico's **Buró de Crédito** service into credit assessment and pre-registration. Contributed to a PHP-to-TypeScript migration using microservices with hexagonal architecture on AWS Lambda.
+- Contributed to the backend of a committee tool backed by PostgreSQL. It scheduled Google Meet calls, recorded votes, and generated PDFs for signature through DocuSign.
 
-- **Desarrollo independiente** · Sept. 2021 – ago. 2022. Aplicaciones de inventario y ventas, calculadora de mudanzas y APIs para clientes.
-- **OCASA** · May. 2020 – sept. 2021 · Híbrido. Automatización de operaciones logísticas con Python, pandas y MySQL.
+### Independent | Software Developer
+*Sep 2021 – Aug 2022*
 
-## Proyectos
+- Built an inventory and sales application with Node.js, Express.js, and PostgreSQL, and a calculator that estimated the vehicle needed for a move.
 
-- [Poker Analysis Core](https://github.com/mar-romero/poker) · Biblioteca en Python para evaluar manos de póker y calcular equidad exacta en el river.
+### OCASA | Operations & Automation
+*May 2020 – Sep 2021 · Hybrid*
 
-## Formación e idiomas
+- Automated a logistics task with Python, Selenium, and MySQL, cutting the time from **about 5 hours to about 30 minutes**.
 
-- **Alkemy** · Desarrollo backend con Node.js, ago. 2021.
-- **UTN FRBA** · Desarrollo con Python, 2021.
-- **Instituto Luis A. Huergo** · Técnico electrónico, 2010.
-- **Inglés B2** · Lectura, comprensión oral y comunicación escrita.
+## Technical Skills
+
+- **Application development** · TypeScript, Node.js, Express.js, React, Next.js, Python, Go
+- **Data and integrations** · PostgreSQL, MongoDB, MongoDB Atlas, MySQL, Kafka, NATS, SFTP
+- **Deployment** · AWS, AWS Lambda, Jenkins, Docker, Kubernetes
+- **Applied AI** · RAG, embeddings, hybrid search, fine-tuning, Amazon Bedrock, LangChain
+
+## Selected Project
+
+- [Poker Analysis Core](https://github.com/mar-romero/poker) · Python tools for hand evaluation and exact river equity calculation.
+
+## Education & Languages
+
+- **Alkemy** · Backend Development with Node.js, Aug 2021
+- **UTN FRBA** · Python Development, 2021
+- **Instituto Luis A. Huergo** · Electronics Technician, 2010
+- **English (B2)** · Reading, listening comprehension, and written communication
