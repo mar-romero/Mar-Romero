@@ -1,7 +1,7 @@
 # Marcelo Ezequiel Romero
 
-**Desarrollador Full Stack | TypeScript, Node.js y Next.js**  
-Diseñé y construí un módulo que automatizó la conciliación de pagos y reembolsos en SUGA. También desarrollé backends en Python para asistentes documentales con RAG en AWS.  
+**Full Stack Developer | TypeScript, Node.js y React/Next.js**  
+Desarrollo aplicaciones web e integraciones para equipos de pagos y crédito. En SUGA construí un módulo de conciliación de punta a punta, desde la importación de informes de adquirentes hasta la consulta web. También desarrollé una calculadora de créditos y asistentes documentales con Python y AWS.  
 Buenos Aires, Argentina
 
 [LinkedIn](https://www.linkedin.com/in/mar-romero-/) · [Portafolio](https://mar-romero.vercel.app/) · [Contacto](mailto:romero.marcelo.ar@gmail.com)
@@ -11,15 +11,16 @@ Buenos Aires, Argentina
 ### SUGA · Desarrollador Full Stack (Pagos)
 *Abr. 2025 – nov. 2026 · Argentina, remoto*
 
-- Diseñé y desarrollé un módulo de conciliación que automatizó el cotejo manual de pagos y reembolsos. El flujo buscaba cada hora los reportes de adquirentes por SFTP, normalizaba archivos PDF y CSV a JSON y los comparaba con transacciones internas. Registraba coincidencias, discrepancias y operaciones sin contraparte, y conservaba los cupones discrepantes para cotejarlos en días posteriores.
-- Implementé servicios con **TypeScript, Node.js y Go** e interfaces en **Next.js** para revisar transacciones, comisiones y diferencias. Propuse la arquitectura, las integraciones y los esquemas de datos del módulo.
+- Construí desde cero el módulo de conciliación de pagos y reembolsos con TypeScript y Node.js en el backend y Next.js en el frontend. El equipo pasó de revisar operaciones manualmente a consultar coincidencias, diferencias y faltantes en la web.
+- Automaticé la descarga horaria de informes de Payway, Fiserv, American Express y Naranja vía SFTP. Convertí PDF y CSV a JSON, cotejé los datos con las operaciones internas y conservé los cupones pendientes de conciliación.
+- Propuse la arquitectura, las integraciones y los esquemas de datos del módulo. También trabajé en servicios escritos en **Go**.
 - Usé **NATS** para comunicar módulos de pagos, conciliación y tarjetas prepagas. Integré servicios de **Mastercard** para emitir tarjetas y usé **Jenkins**, Docker y Kubernetes para despliegues en desarrollo.
 
 ### IVCISA · Full Stack Developer & AI Engineer
 *Ago. 2024 – abr. 2025 · Panamá, remoto*
 
 - Desarrollé el **backend en Python** y la interfaz en **Next.js** de tres asistentes documentales con **RAG** que desplegué en AWS. Trabajé con Amazon Bedrock, LangChain, embeddings y búsqueda híbrida en MongoDB Atlas.
-- Evalué por separado la recuperación de fragmentos y la fidelidad de respuestas y citas, con preguntas y respuestas esperadas acordadas con el cliente. En una evaluación de 40 preguntas sobre contratos y adendas, las respuestas correctas con cita válida pasaron de **26 a 36** tras vincular los documentos y considerar la vigencia de las modificaciones.
+- Los clientes aportaban preguntas para calificar las respuestas. Evalué por separado la recuperación de fragmentos y la fidelidad de las respuestas y sus citas. En una evaluación de **40 preguntas** sobre contratos y adendas, las respuestas correctas con cita válida pasaron de **26 a 36 (del 65 % al 90 %)** tras vincular los documentos y considerar la vigencia de las modificaciones.
 - Implementé **Kafka** para comunicar dos servidores bancarios mediante notificaciones.
 
 ### DaCodes · Desarrollador Backend (proyecto DD360)
@@ -42,4 +43,4 @@ Buenos Aires, Argentina
 - **Alkemy** · Desarrollo backend con Node.js, ago. 2021.
 - **UTN FRBA** · Desarrollo con Python, 2021.
 - **Instituto Luis A. Huergo** · Técnico electrónico, 2010.
-- **Inglés B2** · Lectura, escucha y comunicación escrita.
+- **Inglés B2** · Lectura, comprensión oral y comunicación escrita.
